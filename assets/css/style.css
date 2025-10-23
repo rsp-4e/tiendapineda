@@ -1,0 +1,70 @@
+/* ==============================
+   Tienda X - Estilos Personalizados
+   ============================== */
+
+/* Variables CSS */
+:root {
+  --color-primario: #0d6efd;   /* Azul Bootstrap */
+  --color-secundario: #6c757d; /* Gris neutro */
+  --color-acento: #dc3545;     /* Rojo oferta */
+  --color-fondo: #f8f9fa;      /* Fondo claro */
+  --color-texto: #212529;      /* Texto oscuro */
+
+  --fuente-titulos: 'Poppins', sans-serif;
+  --fuente-texto: 'Roboto', sans-serif;
+}
+
+/* Reset básico */
+body {
+  font-family: var(--fuente-texto);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+  margin: 0;
+  padding: 0;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5 {
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  color: var(--color-texto);
+}
+
+/* Navbar */
+.navbar {
+  font-family: var(--fuente-titulos);
+}
+
+/* Hero */
+#hero {
+  background-color: var(--color-fondo);
+  padding-top: 6rem; /* compensa la navbar fija */
+}
+
+/* Cards del catálogo */
+.card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+.price {
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: var(--color-primario);
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-primario);
+  color: white;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+footer a:hover {
+  opacity: 0.8;
+}

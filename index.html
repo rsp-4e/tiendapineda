@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda Pineda</title>
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <meta name="description" content="Tienda Pineda - Moda accesible para jóvenes y adultos. Encuentra ropa y accesorios al mejor precio.">
+
+</head>
+<body>
+  <!-- Navbar fija -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Tienda Pineda</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ventajas">Ventajas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="py-5 bg-light text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Moda accesible para todos</h1>
+      <p class="lead mb-4">Encuentra tu estilo con la mejor relación calidad-precio en Tienda Pineda.</p>
+      <a href="#catalogo" class="btn btn-primary btn-lg">Ver Catálogo</a>
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section id="catalogo" class="container my-5">
+    <h2 class="mb-4 text-center">Catálogo de Productos</h2>
+    <div class="row g-4">
+      <!-- Card Producto 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-accesorios.jpg" class="card-img-top img-fluid" alt="Accesorios de moda mujer">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bolso Mano Elegante 
+              <span class="badge bg-danger">Oferta</span>
+            </h5>
+            <p class="price">$32.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card Producto 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-camisa.jpg" class="card-img-top img-fluid" alt="Camisa casual hombre">
+          <div class="card-body text-center">
+            <h5 class="card-title">Camisa Casual 
+              <span class="badge bg-success">Nuevo</span>
+            </h5>
+            <p class="price">$24.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card Producto 3 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-bolsovintage.jpg" class="card-img-top img-fluid" alt="Bolso vintage cuero">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bolso Vintage</h5>
+            <p class="price">$29.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Cards Producto 4 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-jeans.jpg" class="card-img-top img-fluid" alt="Pantalón jeans azul clásico unisex">
+          <div class="card-body text-center">
+            <h5 class="card-title">Pantalón Jeans</h5>
+            <p class="price">$34.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Cards Producto 5 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-chaqueta.jpg" class="card-img-top img-fluid" alt="Chaqueta de cuero negra estilo urbano para adultos">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chaqueta de cuero</h5>
+            <p class="price">$39.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+      <!-- Cards Producto 6 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm rounded">
+          <img src="assets/img/producto-zapatillas.jpg" class="card-img-top img-fluid" alt="Zapatillas deportivas blancas para hombre y mujer">
+          <div class="card-body text-center">
+            <h5 class="card-title">Zapatillas deportivas</h5>
+            <p class="price">$44.990</p>
+            <a href="#contacto" class="btn btn-primary btn-sm">Agregar</a>
+            <a href="#" class="btn btn-outline-secondary btn-sm">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ventajas -->
+  <section id="ventajas" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4 text-center">¿Por qué elegir Tienda Pineda?</h2>
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <i class="bi bi-truck display-5 text-primary mb-3"></i>
+          <h5>Envíos rápidos</h5>
+          <p>Recibe tus productos en la puerta de tu casa en pocos días.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-shield-check display-5 text-primary mb-3"></i>
+          <h5>Compra segura</h5>
+          <p>Pagos protegidos y garantía en todos nuestros productos.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-stars display-5 text-primary mb-3"></i>
+          <h5>Moda actual</h5>
+          <p>Diseños modernos que siguen las últimas tendencias.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="container my-5">
+    <h2 class="mb-4 text-center">Contacto y Pedidos</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <form class="needs-validation" novalidate>
+          <!-- Nombre -->
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required>
+            <label for="nombre">Nombre completo</label>
+            <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+          </div>
+          <!-- Email -->
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+            <label for="email">Correo electrónico</label>
+            <div class="invalid-feedback">Introduce un correo válido (ej: nombre@ejemplo.com).</div>
+          </div>
+          <!-- Teléfono -->
+          <div class="form-floating mb-3">
+            <input type="tel" class="form-control" id="telefono" placeholder="Ej: +56 9 1234 5678"
+                   pattern="^\+?\d{7,15}$">
+            <label for="telefono">Teléfono (opcional)</label>
+            <div class="invalid-feedback">El teléfono debe tener entre 7 y 15 dígitos (ej: +56912345678).</div>
+          </div>
+          <!-- Producto de interés -->
+          <div class="form-floating mb-3">
+            <select class="form-select" id="producto" required>
+              <option value="" disabled selected>Selecciona un producto</option>
+              <option value="Bolso Mano Elegante">Bolso Mano Elegante</option>
+              <option value="Camisa Casual">Camisa Casual</option>
+              <option value="Bolso Vintage">Bolso Vintage</option>
+              <option value="Pantalón Jeans">Pantalón Jeans</option>
+              <option value="Chaqueta de cuero">Chaqueta de cuero</option>
+              <option value="Zapatillas deportivas">Zapatillas deportivas</option>
+            </select>
+            <label for="producto">Producto de interés</label>
+            <div class="invalid-feedback">Selecciona un producto.</div>
+          </div>
+          <!-- Mensaje -->
+          <div class="form-floating mb-3">
+            <textarea class="form-control" id="mensaje" placeholder="Escribe tu mensaje" 
+                      style="height: 120px;" required></textarea>
+            <label for="mensaje">Mensaje</label>
+            <div class="invalid-feedback">Por favor escribe un mensaje.</div>
+          </div>
+          <!-- Botón enviar -->
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+        <!-- Alerta de éxito simulada -->
+        <div id="alerta-exito" class="alert alert-success mt-3 d-none" role="alert">
+          ¡Gracias! Tu mensaje ha sido enviado con éxito. Te contactaremos pronto.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-2">© 2025 Tienda Pineda - Contacto: infopineda@gmail.com</p>
+      <div>
+        <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Validación Bootstrap + alerta simulada -->
+  <script>
+    (() => {
+      'use strict'
+      const form = document.querySelector('.needs-validation')
+      const alerta = document.getElementById('alerta-exito')
+
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault()
+          event.stopPropagation()
+        } else {
+          event.preventDefault()
+          form.classList.remove('was-validated')
+          form.reset()
+          alerta.classList.remove('d-none')
+          setTimeout(() => alerta.classList.add('d-none'), 4000)
+        }
+        form.classList.add('was-validated')
+      }, false)
+    })()
+  </script>
+</body>
+</html>
